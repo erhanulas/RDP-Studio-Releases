@@ -23,6 +23,6 @@ EU RDP → Güncellemeleri Denetle veya Ayarlar → Güncellemeler. Otomatik den
 - Parolasız JSON / Windows `.rdp` içe ve dışa aktarma
 - Aydınlık, karanlık ve sistem teması
 - Bağlantı geçmişi ve süreler
-- Command → Ctrl eşlemesi ve aktif RDP oturumuyla çift yönlü metin panosu
+- Command → Ctrl eşlemesi ve aktif RDP oturumuyla çift yönlü metin, görsel ve dosya panosu
 
 Geliştirme sürümüdür. Uzun süreli bağlantı ve farklı Windows sürümleriyle kabul testleri devam eder.

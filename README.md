@@ -1,4 +1,6 @@
-# EU RDP — macOS sürümleri
+# RDP Studio — macOS sürümleri
+
+RDP Studio, EU RDP’nin yeni adıdır.
 
 Apple Silicon için yerel macOS uzak masaüstü istemcisi. **macOS 27 veya üzeri** gerekir.
 
@@ -6,13 +8,13 @@ Bu depo yalnızca kurulum paketlerini, imzalı güncelleme akışını ve sürü
 
 ## Kurulum
 
-[Son sürümden](https://github.com/erhanulas/EU-RDP-Releases/releases/latest) `.pkg` dosyasını indirin ve macOS Installer ile açın. Uygulama `/Applications/EU RDP.app` konumuna kurulur. Kurulum yönetici yetkisi isteyebilir. Eski `~/Applications` kopyası yerine bu konumdaki uygulamayı açın.
+[Son sürümden](https://github.com/erhanulas/EU-RDP-Releases/releases/latest) `.dmg` dosyasını indirin. DMG’yi açıp uygulamayı Uygulamalar klasörüne sürükleyin. RDP Studio sürümleri `/Applications/RDP Studio.app` adını kullanır.
 
-Uygulama kalıcı yerel sertifikayla imzalanmıştır. Apple Developer ID ile imzalanmış veya Apple tarafından noter onaylı değildir; macOS ilk açılışta güven onayı isteyebilir. Kurulum paketinin SHA-256 özeti her sürümle birlikte yayımlanır. Uygulama içi güncelleme akışı ve indirmeler ayrıca Ed25519 imzasıyla doğrulanır.
+Uygulama Developer ID ile imzalanır ve Apple noter onayından geçer. SHA-256 özeti her sürümle birlikte yayımlanır. Uygulama içi güncelleme akışı ve indirmeler ayrıca Ed25519 imzasıyla doğrulanır.
 
 ## Güncelleme
 
-EU RDP → Güncellemeleri Denetle veya Ayarlar → Güncellemeler. Otomatik denetim varsayılan olarak açıktır ve ayarlardan kapatılabilir. Kurulum kullanıcı onayıyla yapılır; açık RDP bağlantıları kapanır. Windows oturumu kapatılmaz.
+RDP Studio → Güncellemeleri Denetle veya Ayarlar → Güncellemeler. Otomatik denetim varsayılan olarak açıktır ve ayarlardan kapatılabilir. Kurulum kullanıcı onayıyla yapılır; açık RDP bağlantıları kapanır. Windows oturumu kapatılmaz.
 
 ## Özellikler
 
@@ -20,7 +22,7 @@ EU RDP → Güncellemeleri Denetle veya Ayarlar → Güncellemeler. Otomatik den
 - Tek pencerede sürüklenebilir RDP sekmeleri
 - Retina görüntü ve otomatik çözünürlük
 - Ortak hesaplar ve macOS Anahtar Zinciri’nde parolalar
-- Parolasız JSON / Windows `.rdp` içe ve dışa aktarma
+- JSON ve Windows `.rdp` içe ve dışa aktarma
 - Aydınlık, karanlık ve sistem teması
 - Bağlantı geçmişi ve süreler
 - Command → Ctrl eşlemesi ve aktif RDP oturumuyla çift yönlü metin, görsel ve dosya panosu

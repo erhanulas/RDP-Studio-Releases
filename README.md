@@ -8,7 +8,7 @@ Bu depo yalnızca kurulum paketlerini, imzalı güncelleme akışını ve sürü
 
 ## Kurulum
 
-[Son sürümden](https://github.com/erhanulas/EU-RDP-Releases/releases/latest) kurulum dosyasını indirin. `.pkg` dosyasını macOS Installer ile açın. `.dmg` dosyası için uygulamayı Uygulamalar klasörüne sürükleyin. RDP Studio, `/Applications/RDP Studio.app` konumuna kurulur. 0.4.81 geçiş paketi yönetici onayı ister ve kapalı durumdaki eski EU RDP kopyasını arşivler.
+[Son sürümden](https://github.com/erhanulas/RDP-Studio-Releases/releases/latest) kurulum dosyasını indirin. `.pkg` dosyasını macOS Installer ile açın. `.dmg` dosyası için uygulamayı Uygulamalar klasörüne sürükleyin. RDP Studio, `/Applications/RDP Studio.app` konumuna kurulur. 0.4.81 geçiş paketi yönetici onayı ister ve kapalı durumdaki eski EU RDP kopyasını arşivler.
 
 Uygulama Developer ID ile imzalanır ve Apple noter onayından geçer. SHA-256 özeti her sürümle birlikte yayımlanır. Uygulama içi güncelleme akışı ve indirmeler ayrıca Ed25519 imzasıyla doğrulanır.
 
